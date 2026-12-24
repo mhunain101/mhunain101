@@ -39,9 +39,11 @@ Chartered Management Accountancy studies, up to managerial level
 
 Developing a financial management and accounting system for Punjab Engineering Academy. The project replaces legacy accounting processes with a digital double-entry system and incorporates financial controls, audit trails, access management and reporting.
 
-### Internal File-Sharing Application
+### LAN File Sharing Portal
 
-Developed and deployed a Python-based file-sharing portal for internal use over the Academy's local network. It provides password-protected access and automatically deletes shared files after five minutes.
+Developed a Python Flask-based local-network file-sharing application featuring password-protected access, multiple file uploads, browser-based downloads and automatic five-minute file expiry. The project incorporates session security, CSRF protection, upload validation and SQLite-based file lifecycle management.
+
+Repository: https://github.com/mhunain101/lan-file-sharing-portal-demo
 
 ## Certifications and Professional Development
 
